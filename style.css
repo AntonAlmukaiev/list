@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    min-height: 100vh;
+    padding: 50px 20px;
+    color: #e2e8f0;
+}
+
+h1 {
+    text-align: center;
+    font-size: 32px;
+    color: #fff;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 24px rgba(99, 179, 237, 0.6);
+}
+
+/* ОБГОРТКА */
+.schedule {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* СПИСОК ДНІВ — у рядок */
+.days {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    flex-wrap: wrap;
+}
+
+.days > li {
+    flex: 1;
+    min-width: 220px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 24px 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.days > li:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.4);
+}
+
+/* НАЗВА ДНЯ */
+.day {
+    display: block;
+    font-size: 18px;
+    font-weight: 700;
+    color: #f6d060;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid rgba(246, 208, 96, 0.25);
+    letter-spacing: 0.5px;
+}
+
+/* СПИСОК УРОКІВ */
+.lessons {
+    padding-left: 20px;
+}
+
+.lessons li {
+    padding: 6px 0;
+    font-size: 14px;
+    color: #90cdf4;
+    line-height: 1.5;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.lessons li:last-child {
+    border-bottom: none;
+}
+
+.lessons li::marker {
+    color: #63b3ed;
+    font-weight: 700;
+}
